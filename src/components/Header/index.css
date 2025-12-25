@@ -1,0 +1,38 @@
+.header-bg-container {
+  background-color: #202020;
+  height: 15vh;
+  /* width: 100%; */
+  font-family: roboto;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 50px;
+}
+.un-list1 {
+  list-style-type: none;
+  display: flex;
+  flex-direction: row;
+}
+.li-item {
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: bold;
+  padding-left: 20px;
+}
+.web-logo {
+  height: 50px;
+  width: 130px;
+}
+.log-out-btn {
+  background-color: #6366f1;
+  padding: 7px 20px 7px 20px;
+  border-radius: 4px;
+  border: none;
+  color: #ffffff;
+  font-feature-settings: 14px;
+  font-weight: bold;
+}
+.link {
+  text-decoration: none;
+}

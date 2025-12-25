@@ -1,0 +1,90 @@
+.company-logo {
+  height: 70px;
+  width: 70px;
+}
+.card-bg-contianer {
+  background-color: #121212;
+  /* height: 100px; */
+  padding: 30px;
+  width: 700px;
+  font-family: roboto;
+  border-radius: 10px;
+  margin: 0px 50px 20px 50px;
+}
+.title {
+  color: #ffffff;
+  font-size: 24px;
+}
+.rating {
+  font-size: 20px;
+  font-weight: bold;
+  color: #ffffff;
+  padding-left: 10px;
+}
+.rating-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding-top: 8px;
+}
+.logo-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.rating-div {
+  padding-left: 20px;
+}
+.icon {
+  font-size: 20px;
+  color: #ffffff;
+}
+.location {
+  color: #ffffff;
+  font-size: 16px;
+  padding-left: 8px;
+}
+.icon-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding-right: 20px;
+  /* justify-content: center; */
+}
+.lpa {
+  font-size: 22px;
+  color: #ffffff;
+  font-weight: bold;
+}
+.icon-flex {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.icons-main-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 20px;
+  padding-bottom: 10px;
+}
+.description-para {
+  font-size: 20px;
+  font-weight: bold;
+  color: #ffffff;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+.detail-description {
+  font-size: 15px;
+  color: #ffffff;
+  line-height: 25px;
+}
+.star-icon {
+  font-size: 30px;
+  color: #fbbf24;
+}
+.card-link {
+  text-decoration: none;
+}

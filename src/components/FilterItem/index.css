@@ -1,0 +1,59 @@
+.color {
+  color: #ffffff;
+}
+.filter-bg-container {
+  margin-left: 50px;
+  margin-top: 20px;
+}
+.bg-info-image {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/profile-bg.png');
+  height: 300px;
+  width: 350px;
+  background-size: cover;
+  margin-bottom: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 30px;
+}
+.type-para {
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: bold;
+  padding-top: 10px;
+}
+.label {
+  color: #ffffff;
+  font-size: 18px;
+  margin: 100px 0px 8px 0px;
+}
+.input {
+  height: 15px;
+  width: 15px;
+  margin-right: 10px;
+}
+.input-container {
+  margin: 10px 0px 0px 0px;
+}
+.hr {
+  margin-top: 20px;
+}
+.bio-image {
+  height: 60px;
+  width: 60px;
+}
+.bio-head {
+  color: #4f46e5;
+  font-size: 25px;
+  font-weight: bold;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+.bio-para {
+  color: #475569;
+  font-size: 18px;
+}
+.un-list {
+  display: flex;
+  flex-direction: column;
+}

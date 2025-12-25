@@ -1,0 +1,23 @@
+.similar-bg-container {
+  background-color: #121212;
+  margin: 0px 50px 0px 50px;
+  border-radius: 10px;
+  padding: 50px;
+  height: 80vh;
+}
+.similar-logo {
+  height: 70px;
+  width: 70px;
+}
+.similar-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.similar-job-title {
+  font-size: 20px;
+  color: #ffffff;
+}
+.similar-job-head-container {
+  padding-left: 20px;
+}

@@ -1,0 +1,39 @@
+.job-main-container {
+  /* height: 85vh; */
+  background-size: cover;
+  padding: 20px 50px 50px 50px;
+}
+.serach-input {
+  background-color: transparent;
+  width: 290px;
+  border: none;
+  outline: none;
+  padding-left: 10px;
+  color: #7e858e;
+  font-size: 16px;
+}
+.serach-input-container {
+  width: 350px;
+  height: 35px;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+.search-icon {
+  background-color: transparent;
+  font-size: 20px;
+  color: #64748b;
+  font-weight: bold;
+}
+.btn-container {
+  background-color: #475569;
+  height: 33px;
+  width: 50px;
+  border-top-right-radius: 4px;
+  border-bottom-right-radius: 4px;
+  border: none;
+  outline: none;
+}
